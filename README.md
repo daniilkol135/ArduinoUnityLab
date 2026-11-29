@@ -12,29 +12,6 @@
 
 *Schematic capture with live nodal analysis*
 
-</div>
-
----
-
-<div align="center">
-
-<img src="docs/screenshots/editor.png" alt="Редактор схем" width="920"/>
-
-</div>
-
-> Схема решается **живьём** на каждом изменении: токи и напряжения считаются модифицированным методом узловых потенциалов (MNA), результаты подсвечиваются прямо на карточках компонентов.
-
-<br/>
-
-<div align="center">
-<table>
-<tr>
-<td width="50%" align="center"><img src="docs/screenshots/sketch-editor.png" alt="Скетч-редактор" width="440"/><br/><sub><b>Большое окно кода</b> — нумерация строк, ошибки с номером строки, Ctrl+Enter</sub></td>
-<td width="50%" align="center"><img src="docs/screenshots/menu.png" alt="Главное меню" width="440"/><br/><sub><b>Главное меню</b> — новые схемы, недавние файлы, портативный exe</sub></td>
-</tr>
-</table>
-</div>
-
 ## ✨ Возможности
 
 - 🎛 **15+ компонентов**: резисторы, блоки питания, LED, переключатели, лампы, диоды, стабилитроны, предохранители, потенциометры, источники тока, моторы, зуммеры, вольтметры и амперметры
